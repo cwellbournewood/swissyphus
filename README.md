@@ -4,7 +4,7 @@ Updated 2026-12-16 by `.github/workflows/stats.yml` on `main`. Raw data: the CSV
 
 | Metric | Last 7 days | Last 30 days | All recorded |
 |---|---:|---:|---:|
-| npm downloads | 99 | 401 | 1480 |
+| npm downloads | 104 | 406 | 1485 |
 
 - `.mcpb` downloads, all releases (cumulative): **5**
 - Stars 2 · forks 0 · watchers 0
