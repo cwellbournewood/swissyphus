@@ -1,10 +1,10 @@
 # Swissyphus usage stats
 
-Updated 2026-12-31 by `.github/workflows/stats.yml` on `main`. Raw data: the CSV files in this branch.
+Updated 2027-01-01 by `.github/workflows/stats.yml` on `main`. Raw data: the CSV files in this branch.
 
 | Metric | Last 7 days | Last 30 days | All recorded |
 |---|---:|---:|---:|
-| npm downloads | 158 | 463 | 1745 |
+| npm downloads | 153 | 464 | 1754 |
 
 - `.mcpb` downloads, all releases (cumulative): **5**
 - Stars 2 · forks 0 · watchers 0
